@@ -1,0 +1,55 @@
+body {
+    font-family: sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+    margin: 20px;
+}
+
+.container {
+    max-width: 768px;
+    margin: auto;
+    overflow: auto;
+    padding: 0 20px;
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+#punchline-form {
+    display: flex;
+    flex-direction: column;
+}
+
+textarea {
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+button {
+    background: #333;
+    color: #fff;
+    border: 0;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #555;
+}
+
+#punchlines-container {
+    margin-top: 20px;
+}
+
+#punchlines-list {
+    list-style: none;
+    padding: 0;
+}
+
+#punchlines-list li {
+    background: #fff;
+    margin-bottom: 5px;
+    padding: 10px;
+}

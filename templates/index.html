@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Punchline Generator</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Punchline Generator</h1>
+        <p>Enter a joke setup and we'll give you some punchlines!</p>
+        <form id="punchline-form">
+            <textarea id="setup" name="setup" rows="4" placeholder="Why did the chicken cross the road?"></textarea>
+            <button type="submit">Get Punchlines</button>
+        </form>
+        <div id="punchlines-container">
+            <h2>Punchlines</h2>
+            <ul id="punchlines-list">
+            </ul>
+        </div>
+    </div>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
